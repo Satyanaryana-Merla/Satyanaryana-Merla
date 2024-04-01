@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Satyanarayana</h1>
 <h3 align="center">A passionate Data Scientist from India</h3>
 
-- 👨‍💻 All of my projects are available at [https://github.com/Satyanaryana-Merla](https://github.com/Satyanaryana-Merla)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
