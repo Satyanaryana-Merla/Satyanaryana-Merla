@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">Data engineering and cloud technology banner</title>
+  <desc id="desc">A dark navy technology scene connecting databases, data pipelines, cloud infrastructure, servers, and an AI network.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061326"/><stop offset=".55" stop-color="#091B35"/><stop offset="1" stop-color="#030B18"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0EA5E9"/><stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#16416B" stroke-width="1" opacity=".38"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="480" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="480" rx="28" fill="url(#grid)" opacity=".55"/>
+  <path d="M0 380C190 280 270 470 460 365S760 300 930 385s340 45 670-125" fill="none" stroke="#0EA5E9" stroke-width="2" opacity=".25"/>
+  <path d="M0 420C180 315 290 490 500 390s330-95 475-5 365 42 625-140" fill="none" stroke="#38BDF8" stroke-width="2" opacity=".18"/>
+  <g opacity=".72" stroke="#15558B" fill="none">
+    <path d="M35 92H430M35 112H280M1180 70H1550M1290 90H1550"/>
+    <path d="M90 0V480M1520 0V480" opacity=".35"/>
+  </g>
+  <g transform="translate(105 140)" filter="url(#glow)">
+    <ellipse cx="105" cy="28" rx="105" ry="30" fill="#0B3A68" stroke="#38BDF8" stroke-width="4"/>
+    <path d="M0 28V188c0 17 47 31 105 31s105-14 105-31V28" fill="#08294B" stroke="#2563EB" stroke-width="4"/>
+    <path d="M0 78c0 17 47 31 105 31s105-14 105-31M0 132c0 17 47 31 105 31s105-14 105-31" fill="none" stroke="#38BDF8" stroke-width="3" opacity=".9"/>
+    <ellipse cx="105" cy="28" rx="105" ry="30" fill="none" stroke="#67E8F9" stroke-width="3"/>
+  </g>
+  <g stroke="url(#cyan)" stroke-width="4" fill="none" filter="url(#glow)">
+    <path d="M315 258H390M545 258H620M770 258H855M855 258C940 258 935 180 1030 180H1110"/>
+    <circle cx="315" cy="258" r="6" fill="#67E8F9"/><circle cx="545" cy="258" r="6" fill="#67E8F9"/>
+    <circle cx="770" cy="258" r="6" fill="#67E8F9"/><circle cx="855" cy="258" r="6" fill="#67E8F9"/>
+  </g>
+  <g transform="translate(390 195)">
+    <rect width="155" height="126" rx="18" fill="#0B2545" stroke="#2563EB" stroke-width="3"/>
+    <rect x="14" y="14" width="127" height="98" rx="12" fill="none" stroke="#1D4ED8" opacity=".7"/>
+    <g stroke="#67E8F9" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M55 48l-18 18 18 18M100 48l18 18-18 18M86 38l-18 56"/>
+    </g>
+  </g>
+  <g transform="translate(620 195)">
+    <rect width="150" height="126" rx="18" fill="#0B2545" stroke="#0EA5E9" stroke-width="3"/>
+    <g fill="#0E7490" stroke="#67E8F9" stroke-width="3">
+      <rect x="62" y="18" width="28" height="23" rx="5"/><rect x="18" y="82" width="34" height="24" rx="5"/><rect x="98" y="82" width="34" height="24" rx="5"/>
+    </g>
+    <g stroke="#67E8F9" stroke-width="3" fill="none"><path d="M76 41V62H35V82M76 62h39v20"/></g>
+  </g>
+  <g transform="translate(1120 115)" filter="url(#glow)">
+    <path d="M65 95c-47 0-69-27-57-58 10-25 34-34 58-28 17-42 81-43 100-3 39-5 71 25 64 60-5 24-27 31-52 31H65z" fill="#0B3158" stroke="#38BDF8" stroke-width="4"/>
+    <path d="M126 68v78m-18-18 18 18 18-18" stroke="#67E8F9" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(1125 290)">
+    <rect width="195" height="46" rx="10" fill="#0B3158" stroke="#38BDF8" stroke-width="3"/>
+    <rect y="58" width="195" height="46" rx="10" fill="#0B3158" stroke="#2563EB" stroke-width="3"/>
+    <rect y="116" width="195" height="46" rx="10" fill="#0B3158" stroke="#38BDF8" stroke-width="3"/>
+    <g fill="#67E8F9"><circle cx="165" cy="23" r="5"/><circle cx="180" cy="23" r="5"/><circle cx="165" cy="81" r="5"/><circle cx="180" cy="81" r="5"/><circle cx="165" cy="139" r="5"/><circle cx="180" cy="139" r="5"/></g>
+    <g stroke="#1D4ED8" stroke-width="4"><path d="M20 23h68M20 81h68M20 139h68"/></g>
+  </g>
+  <g transform="translate(1390 105)" fill="none" stroke="#22D3EE" stroke-width="3">
+    <path d="M72 0L22 42 5 112 70 150 140 110 124 40zM22 42l102-2M5 112l135-2M72 0l-2 150M22 42l48 108 54-110M5 112l67-112 68 110"/>
+    <g fill="#38BDF8" stroke="none"><circle cx="72" cy="0" r="7"/><circle cx="22" cy="42" r="7"/><circle cx="5" cy="112" r="7"/><circle cx="70" cy="150" r="7"/><circle cx="140" cy="110" r="7"/><circle cx="124" cy="40" r="7"/></g>
+  </g>
+  <g fill="#38BDF8" opacity=".7">
+    <circle cx="980" cy="365" r="5"/><circle cx="1015" cy="345" r="3"/><circle cx="1060" cy="375" r="4"/>
+    <circle cx="350" cy="390" r="4"/><circle cx="410" cy="420" r="3"/><circle cx="475" cy="390" r="4"/>
+    <circle cx="900" cy="90" r="3"/><circle cx="960" cy="115" r="5"/><circle cx="1030" cy="85" r="3"/>
+  </g>
+  <rect x="1.5" y="1.5" width="1597" height="477" rx="27" fill="none" stroke="#1D4ED8" stroke-width="3" opacity=".7"/>
+</svg>
