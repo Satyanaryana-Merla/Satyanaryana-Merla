@@ -1,9 +1,10 @@
+<!-- Premium dark engineering portfolio for Satyanaryana-Merla -->
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Illustration of databases, data pipelines, cloud infrastructure, and AI" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Data engineering illustration: database, pipelines, cloud infrastructure, servers, and AI network" width="100%" />
 </p>
 
 <h1 align="center">Satyanarayana Merla</h1>
-<h3 align="center">Data Engineer · Python Developer · AI/ML Enthusiast</h3>
+<h3 align="center">Data Engineer&nbsp; | &nbsp;Python Developer&nbsp; | &nbsp;AI/ML Enthusiast</h3>
 
 <p align="center">
   Building dependable data pipelines, financial data workflows, and backend services with Python, SQL, and AWS.
@@ -19,102 +20,82 @@
 
 ---
 
-## About
-
-I'm a backend-focused Data Engineer with a background in Python development and applied machine learning. I enjoy turning complex data workflows into reliable, maintainable systems—with particular interest in financial data processing, ETL design, and performance optimization.
-
-My day-to-day engineering toolkit centers on **Python, SQL, PostgreSQL, and AWS**.
-
-## Engineering focus
-
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>01 · Data Engineering</h3>
-      <p>ETL workflows, data transformation, validation, batch processing, and pipeline orchestration.</p>
+    <td width="48%" valign="middle">
+      <h2>👋 About Me</h2>
+      <p>I'm a backend-focused Data Engineer with a background in Python development and applied machine learning. I enjoy turning complex data workflows into reliable, maintainable systems.</p>
+      <p>My interests include financial data processing, ETL design, cloud-based workflows, and performance optimization.</p>
+      <p><strong>Core toolkit:</strong><br/>Python · SQL · PostgreSQL · AWS</p>
     </td>
-    <td width="33%" valign="top">
-      <h3>02 · Cloud & Backend</h3>
-      <p>AWS Lambda, S3, Glue, Step Functions, Python APIs, relational databases, and Docker.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>03 · Applied AI/ML</h3>
-      <p>Predictive modeling, recommendation systems, and computer-vision applications.</p>
+    <td width="52%" valign="middle">
+      <h2>🚀 At a Glance</h2>
+      <img src="assets/at-a-glance.svg" alt="Four focus areas: data pipelines and ETL, AWS and backend, financial data workflows, and applied machine learning" width="100%" />
     </td>
   </tr>
 </table>
 
-## Technical toolkit
+## 🧰 Technical Stack
 
-**Languages & data processing**
+<p align="center">
+  <img src="assets/technology-stack.svg" alt="Technology groups: Python and data processing; AWS and infrastructure; PostgreSQL, MySQL, Redshift and MongoDB; Django, Flask and machine learning tools" width="100%" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+<p align="center">
+  <strong>Data:</strong> Python · SQL · Pandas · NumPy · PySpark &nbsp;|&nbsp;
+  <strong>Cloud:</strong> AWS Lambda · S3 · Glue · Step Functions · Docker
+  <br/>
+  <strong>Databases:</strong> PostgreSQL · MySQL · Redshift · MongoDB &nbsp;|&nbsp;
+  <strong>Backend / ML:</strong> Django · Flask · scikit-learn · TensorFlow · Keras · OpenCV
+</p>
 
-**Cloud & infrastructure**
+## 💻 Featured Projects
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![AWS Glue](https://img.shields.io/badge/Glue-7B42BC?style=flat-square&logo=amazonaws&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Amazon Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
-
-**Backend & machine learning**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-## Selected public projects
+<p align="center">
+  <img src="assets/featured-projects.svg" alt="Featured projects: financial loan analytics, crop recommendation, and fetal ultrasound image classification" width="100%" />
+</p>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Loan Amortization & Cash Flow Analysis</h3>
-      <p>Python workflows for calculating loan payments, interest, principal, and CPR-based prepayments, then consolidating amortization schedules for analysis.</p>
-      <p><strong>Built with:</strong> Python · Pandas · NumPy · Excel</p>
-      <a href="https://github.com/Satyanaryana-Merla/financial-analysis-in-loan-analytics">Explore project →</a>
+    <td width="33%" valign="top">
+      <h3>📊 Loan Amortization &amp; Cash Flow</h3>
+      <p>Python workflows that calculate loan payments, interest, principal, and CPR-based prepayments, then consolidate amortization schedules for analysis.</p>
+      <p><strong>Tools:</strong> Python · Pandas · NumPy · Excel</p>
+      <a href="https://github.com/Satyanaryana-Merla/financial-analysis-in-loan-analytics">View repository →</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>Crop Recommendation System</h3>
+    <td width="33%" valign="top">
+      <h3>🌱 Crop Recommendation</h3>
       <p>A machine-learning application that uses agricultural input data to recommend suitable crops, presented through a Streamlit interface.</p>
-      <p><strong>Built with:</strong> Python · scikit-learn · Streamlit</p>
-      <a href="https://github.com/Satyanaryana-Merla/Crop-Recommendation-System-using-KNN-Algorithm">Explore project →</a>
+      <p><strong>Tools:</strong> Python · scikit-learn · Streamlit</p>
+      <a href="https://github.com/Satyanaryana-Merla/Crop-Recommendation-System-using-KNN-Algorithm">View repository →</a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>Fetal Ultrasound Image Classification</h3>
-      <p>A CNN-based computer-vision project to classify four anatomical structures in 2D fetal ultrasound images: abdomen, thorax, brain, and femur. The dataset and labels are not included in the public repository for privacy reasons.</p>
-      <p><strong>Built with:</strong> Python · CNN · Image Processing</p>
-      <a href="https://github.com/Satyanaryana-Merla/Classifying-anatomical-structure-in-2D-fetal-ultrasound-images">Explore project →</a>
+    <td width="34%" valign="top">
+      <h3>🧠 Fetal Ultrasound Classification</h3>
+      <p>A CNN-based computer-vision project classifying four anatomical structures in 2D fetal ultrasound images. Dataset and labels are withheld for privacy.</p>
+      <p><strong>Tools:</strong> Python · CNN · Image Processing</p>
+      <a href="https://github.com/Satyanaryana-Merla/Classifying-anatomical-structure-in-2D-fetal-ultrasound-images">View repository →</a>
     </td>
   </tr>
 </table>
 
-## How I approach engineering
+## 🎯 Engineering Focus
+
+<p align="center">
+  <img src="assets/engineering-focus.svg" alt="Three engineering focus areas: data engineering, cloud and backend engineering, and applied AI and machine learning" width="100%" />
+</p>
+
+## ⚙️ How I Approach Engineering
 
 - **Understand the data:** trace source inputs, transformations, business rules, and outputs.
 - **Choose efficient patterns:** use set-based SQL and vectorized processing where appropriate.
 - **Build for reliability:** prioritize data quality, clear ownership, and maintainable workflows.
 - **Keep improving:** profile bottlenecks, simplify systems, and learn continuously.
 
-## Let's connect
+## 🤝 Let's Connect
 
-I'm interested in data engineering, Python backend development, cloud platforms, financial data systems, and applied AI/ML.
+<p align="center">
+  I'm interested in data engineering, Python backend development, cloud platforms, financial data systems, and applied AI/ML.
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/satyanarayanamerla"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
